@@ -50,4 +50,4 @@
 
 [![Tokscale Stats](https://tokscale.ai/api/embed/pinion05/svg)](https://tokscale.ai/u/pinion05)
 
-* I operate GitHub solely through agents.
+* I use dsh /btw
